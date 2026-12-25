@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [8.3.1] - 2026-12-25
+
+### 🔧 Chores
+
+- **deps**: update dependency @hookform/resolvers to v7 ([#482](https://github.com/etsa-tech/etsa.tech/pull/482)) by @renovate[bot]
+
 ## [8.3.0] - 2026-12-01
 
 ### 🐛 Bug Fixes
