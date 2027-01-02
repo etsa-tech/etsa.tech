@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [9.0.0] - 2027-01-02
+
+### ✨ Features
+
+- **posts**: add January 2027 New Year Social ([#488](https://github.com/etsa-tech/etsa.tech/pull/488)) by @bataylor976
+
 ## [8.3.1] - 2026-12-25
 
 ### 🔧 Chores
